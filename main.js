@@ -1,0 +1,23 @@
+let nameInput = document.getElementById("nameInput")
+
+
+const form = document.getElementById("form")
+const displayMessage = document.getElementById("displayMessage")
+const baymass = document.getElementById("baymass")
+
+const chengImg = document.getElementById("chengImg")
+
+form.addEventListener("submit", (e)=>{
+    e.preventDefault()
+if (nameInput.value === "ياسمين") {
+    displayMessage.textContent = "احلي ياسمين كده كده😇"
+    baymass.textContent = "منوره موقعي يعسللل👀"
+    chengImg.src = "WhatsApp Image 2026-01-10 at 1.33.51 AM.jpeg"
+}else{
+        displayMessage.textContent = "انت مش ياسمين اطلع بره😠"
+            baymass.textContent = "مش قولتك اطلع برهه؟!!!!😡"
+                chengImg.src = "WhatsApp Image 2026-01-10 at 1.44.46 AM.jpeg"
+}
+
+
+})
